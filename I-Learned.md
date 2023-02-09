@@ -4,6 +4,8 @@
     - [google/protobuf-gradle-plugin readme에서 examples](https://github.com/google/protobuf-gradle-plugin/blob/master/examples/exampleProject/build.gradle)에 예시가 있는데 버전이 좀 옛날 버전임.
     - 같은 예시로 [grpc-java](https://github.com/grpc/grpc-java) README에 훨씬 자세한 예시가 나와있고 버전도 최신 버전으로 쓰여있음.
     - PR을 날려볼까 하다가 버전을 최신 버전으로 항시 유지할 수 없기에 어렵다고 판단하여 포기
+  - [gradle 7 버전 문법 변경](https://velog.io/@g0709-19/Gradle-Could-not-find-method-compile-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95)
+    - compile, runtime, testCompile, testRuntime -> implementation, runtimeOnly, testImplementation, testRuntimeOnly
 - PR
   - `implementation "com.linecorp.armeria:armeria-grpc:1.21.0"` 이게 빠져있음.
   - [REST tutorial](https://armeria.dev/tutorials/grpc/blog/run-service#1-declare-an-empty-service) 에는 있는 logger 생성 코드가 없음.
